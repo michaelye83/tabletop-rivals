@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fbf6e9">
+<title>桌面大作战 · Tabletop Rivals｜三兄弟实验室</title>
+<meta name="description" content="从一只纸杯、四颗纸球出发。用四个周末，和孩子一起设计、试玩和拍摄一款原创桌面游戏。">
+<style>
+:root{--ink:#172521;--paper:#fbf6e9;--red:#ff562c;--gold:#ffd358;--mint:#85d8b9;--line:#d1cebe}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:28px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif}h1,h2,h3,p{margin:0}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;color:inherit;background:none;border:0}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #1e87cd;outline-offset:5px}.wrap{width:min(1150px,88%);margin:auto}header,.row,nav,.brand,.actions,footer .wrap{display:flex;align-items:center}header,.row,footer .wrap{justify-content:space-between}header{height:82px;border-bottom:1.5px solid}nav,.actions{gap:32px}nav{font-size:14px;font-weight:650}nav a:hover,footer a:hover{text-decoration:underline;text-underline-offset:5px}.brand{font-size:19px;font-weight:900;line-height:1.15;gap:12px;letter-spacing:.04em}.brand small{display:block;font:800 9px/1.5 Arial;letter-spacing:.157em}.logo{width:50px;height:41px}.hero{display:grid;grid-template-columns:46% 54%;align-items:center;padding:40px 0 44px}.hero-copy{position:relative;z-index:1}.eyebrow,.tiny{font:800 13px/1.35 'Courier New',monospace;letter-spacing:.11em;display:flex;align-items:center;gap:12px}.eyebrow:before{content:"";width:28px;height:4px;background:var(--red)}h1{font-size:clamp(55px,6.8vw,90px);font-weight:1000;letter-spacing:-.055em;line-height:1.15;-webkit-text-stroke:.026em currentColor;white-space:nowrap;margin:17px 0 20px}h1 em{font:italic 1000 1.04em/1 Arial;color:var(--red);margin-left:.07em}.lead{font-size:clamp(17px,1.55vw,21px);font-weight:750;letter-spacing:-.02em}.desc{color:#48544c;margin-top:10px;max-width:26em;line-height:1.85}.actions{margin-top:30px;gap:23px}.primary{display:inline-flex;align-items:center;gap:20px;background:var(--gold);border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);font-weight:850;padding:11px 22px;border-radius:10px;transition:transform .15s,box-shadow .15s}.primary:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}.primary svg{width:19px}.textlink{font-weight:700;font-size:15px;border-bottom:1.5px solid}.heroArt{width:105%;margin-left:-3%;display:block;overflow:visible}.season{background:var(--ink);color:var(--paper);padding:46px 0 55px}.tiny{font-size:12px;color:#56605a}.season .tiny{color:var(--gold)}h2{font-size:clamp(28px,3vw,39px);font-weight:900;letter-spacing:-.035em;line-height:1.35;margin:7px 0}h3{font-size:21px;font-weight:800;letter-spacing:-.02em}.row>p{font-size:14px;opacity:.86}.weeks{margin-top:26px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #748079}.week{padding:26px 26px 0 0}.week+.week{border-left:1px solid #52605a;padding-left:26px}.week:last-child{padding-right:0}.week .row{height:67px;margin-bottom:14px}.week svg{width:82px;height:73px}.week b{font:700 13px 'Courier New';color:var(--gold);letter-spacing:.08em}.week p{font-size:15px;color:#d9dfd9;margin-top:9px}.paths{padding:64px 0 52px}.paths .row{margin-bottom:25px}.routegrid{display:grid;grid-template-columns:1fr 1fr;column-gap:54px;align-items:start}.routegrid>div{border-top:2px solid}details{border-bottom:1px solid #bdbdaf}summary{list-style:none;display:flex;align-items:center;gap:19px;cursor:pointer;padding:18px 0;font-size:18px;font-weight:750}summary::-webkit-details-marker{display:none}summary:before{content:attr(data-num);font:bold 16px 'Courier New';color:#b93813}summary:after{content:'+';font:normal 24px Arial;margin-left:auto}details[open] summary:after{content:'−'}details p{padding:0 11px 20px 39px;color:#455149;font-size:15px}.closeout{margin-top:38px;background:var(--mint);border:2px solid;border-radius:14px;padding:23px 30px;box-shadow:4px 4px;font-size:16px}.closeout strong{display:block;font-size:20px;margin-bottom:4px}footer .wrap{padding:23px 0;border-top:1px solid;font-weight:700;font-size:13px}dialog{background:var(--paper);color:var(--ink);border:2px solid;border-radius:18px;padding:32px;width:min(540px,92%);max-height:88dvh;box-shadow:6px 6px var(--ink)}dialog::backdrop{background:#101d1bc2}body:has(dialog[open]){overflow:hidden}dialog h2{font-size:29px;margin-top:12px}dialog button{width:38px;height:38px;border:1.5px solid;border-radius:50%;font-size:26px;line-height:1}dialog button:hover{background:var(--gold)}dialog ol{padding-left:1.4em}dialog li+li{margin-top:10px}dialog aside{background:#f5e8c1;padding:15px 18px;border-radius:8px;font-size:15px}.setup{width:100%;display:block;margin:12px 0 4px}
+@media(max-width:900px){.wrap{width:91%}.hero{grid-template-columns:48% 52%}.desc{font-size:15px}.week{padding-right:15px}.week+.week{padding-left:15px}.week svg{width:65px}.week b{font-size:12px}.actions{gap:16px}.primary{padding:10px 16px;gap:12px}}
+@media(max-width:740px){.wrap{width:89%}header{height:68px}.logo{width:39px}.brand{font-size:16px;gap:8px}.brand small{font-size:7px}nav{font-size:13px;gap:14px}.hero{display:flex;flex-direction:column;align-items:stretch;padding:34px 0 14px}h1{font-size:clamp(49px,14.7vw,78px);margin:13px 0 16px}.lead{font-size:17px}.desc{max-width:34em;margin-top:6px}.actions{margin-top:21px;gap:22px}.heroArt{width:100%;max-width:460px;margin:9px auto 0}.season{padding:34px 0}.week,.week+.week{padding:16px 0 20px 91px;position:relative;border:0}.week+.week{border-top:1px solid #52605a}.week .row{height:auto;margin-bottom:3px}.week svg{position:absolute;left:0;top:23px;width:76px}.week h3{font-size:19px}.week p{margin-top:5px;font-size:14px}.weeks,.routegrid{display:block}.weeks{margin-top:19px}.wrap>.row,.paths>.row{display:block}.paths{padding:36px 0}.paths .row{margin-bottom:18px}.routegrid>div+div{border:0}summary{font-size:17px;padding:14px 0}.closeout{padding:18px;font-size:15px;margin-top:28px}.closeout strong{font-size:18px}dialog{padding:20px}dialog h2{font-size:25px}.tiny{font-size:11px}}
+@media(max-width:390px){nav{gap:10px;font-size:12px}.brand{font-size:14px}.logo{width:32px}.actions{gap:15px}.primary{font-size:15px}.lead{font-size:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.primary{transition:none}}
+</style>
+</head>
+<body id="top">
+<header class="wrap">
+<a class="brand" href="#top"><svg class="logo" viewBox="0 0 55 43" aria-hidden="true"><g stroke="#172521" stroke-width="2.3"><rect x="2" y="12" width="20" height="27" rx="9" fill="#ff562c"/><rect x="17" y="3" width="22" height="36" rx="10" fill="#ffd358"/><rect x="34" y="17" width="19" height="22" rx="9" fill="#85d8b9"/><path stroke-linecap="round" stroke-width="3.2" d="M8 23v2m5-2v2m11-9v2m6-2v2m11 7v2m5-2v2"/></g></svg><span>三兄弟实验室<small>THREE SONS LAB</small></span></a>
+<nav aria-label="项目导航"><a href="#weekends">四周计划</a><a href="#path">升级路线</a></nav>
+</header>
+<main>
+<section class="hero wrap" aria-label="项目介绍">
+<div class="hero-copy">
+<div class="eyebrow">TABLETOP RIVALS</div>
+<h1>桌面大作战<em>!</em></h1>
+<p class="lead">关掉游戏机，把第一关搬上餐桌。</p>
+<p class="desc">孩子画角色、改规则，爸爸负责守擂和写代码。我们打算用四个周末，把一只纸杯变成一款大家都能玩的小游戏。</p>
+<div class="actions"><button type="button" class="primary" id="play" aria-haspopup="dialog">第一局怎么玩<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 10h16m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.5"/></svg></button><a class="textlink" href="#weekends">看试拍计划 ↓</a></div>
+</div>
+<svg class="heroArt" viewBox="0 0 640 468" role="img" aria-label="画着爸爸眼镜和胡子的纸杯戴着纸皇冠，被一颗飞来的纸球击中，差点滑过桌上的红线。">
+<defs>
+<pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.55" fill="#172521"/></pattern>
+<pattern id="stripe" width="8" height="8" patternTransform="rotate(25)" patternUnits="userSpaceOnUse"><path d="M0 0V8" stroke="#172521" stroke-width="2"/></pattern>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round" stroke="#172521" stroke-width="5">
+<path fill="#ffd358" stroke="none" d="M134 154l90 38L152 60l129 100-8-110 87 88 76-125 6 122 141-63-68 112 112 7-84 58 83 41-123 17 44 98-108-64-35 96-53-89-118 76 26-93-138 28 78-77-155-37 137-29Z"/>
+<path fill="url(#dots)" stroke="none" opacity=".45" d="m176 101 114 107-33-90 44 52 122 145-80 74-115 18 57-87-137 23 87-71zM522 212l88-17-61 53 58 31-96 21Z"/>
+<path d="m76 382 501-44 52 49-395 63-179-41Z" fill="#80ceac"/>
+<path d="m55 409 179 41 395-63v10l-394 63-180-40Z" fill="#172521"/>
+<path d="m509 347 73 46" stroke-width="15" stroke="#ff562c" stroke-linecap="butt"/>
+<ellipse cx="375" cy="376" rx="139" ry="18" fill="#172521" transform="rotate(-5 375 376)"/>
+<path d="M194 307 92 344m91-4-63 18m113-19-42 21" fill="none" stroke-width="4"/>
+<g transform="rotate(14 394 238)">
+<path d="M277 350 307 119Q397 92 488 119L511 350Q394 393 277 350Z" fill="#fffdf4"/>
+<path d="M463 126 488 119 511 350Q477 365 428 366Q464 333 463 126Z" fill="#dedbcc" stroke="none"/>
+<path d="m477 216 17 2 15 133-61 10q30-44 29-145" fill="url(#dots)" stroke="none" opacity=".5"/>
+<ellipse cx="397" cy="119" rx="90" ry="16" fill="#f4ecdb"/>
+<path d="M276 343q117 33 235 0c14-4 19 14 3 19q-115 36-241 0c-16-4-11-24 3-19Z" fill="#fffdf4"/>
+<path d="m340 184-21-14m90 7 32-21" stroke-width="11"/>
+<g fill="#fffdf4" stroke-width="8"><rect x="285" y="195" width="72" height="58" rx="19"/><rect x="382" y="189" width="80" height="60" rx="19"/><path d="M358 211q12-9 23 0m81-8 31-11" fill="none"/></g>
+<g fill="#172521"><ellipse cx="317" cy="221" rx="5" ry="11"/><ellipse cx="409" cy="215" rx="5" ry="11"/>
+<path d="M369 268q-12-19-32 0-15 17-26 3 6 39 59 17 52 20 66-22-14 16-39-2-15-12-28 4Z"/>
+<ellipse cx="371" cy="308" rx="15" ry="10"/></g>
+<path d="M363 245q-11 10 7 10" fill="none"/>
+<path d="M462 260l-4 10m15-10-4 10m-165-6-4 10m-8-11-4 10" stroke="#ff562c"/>
+<path d="M441 76q48 18 69 54-2 19-27 4z" fill="#85d8b9"/>
+</g>
+<g transform="rotate(-14 332 65)"><path d="m273 32 45 28 20-48 24 50 45-31-18 76q-48-12-101 1Z" fill="#ff562c"/>
+<path d="m286 90q58-17 108-1l-5 18q-48-11-101 1Z" fill="#ffd358"/><path d="m337 53-9 13 10 9 8-11Z" fill="#fffdf4" stroke-width="3"/></g>
+<path d="m537 110 12-34m10 51 33-25m-21 47 27-4M102 188l-7-16m-10 34-23-10" fill="none"/>
+<path d="M192 227l-1-60 45 50 27-13-11 34 40 12-36 19 18 39-46-18-17 25-9-37-44 20 24-43-48-19Z" fill="#ff562c"/>
+<path d="M193 238 82 235m100 20L29 269m142 7-92 21" fill="none"/>
+<g transform="rotate(-13 178 258)"><path d="m122 245 14-26 40-15 23 7 28 25 5 39-26 29-45 6-27-13-16-26Z" fill="#fffdf4"/>
+<path d="m119 271 34 2 21 20 35-26 18-31 5 39-26 29-45 6-27-13Z" fill="#d7dacc" stroke="none"/>
+<path d="m123 244 31 8 4 22 19 16m-18-19 22-33 26 26-2 21m-25-49-4-32m6 32 24-7m-55 20-16-28m72 46 20-29m-52 53 12 15" fill="none" stroke-width="3.7"/></g>
+<path d="m545 304 9 16 18 4-16 10-4 18-10-15-18-4 16-10Z" fill="#fffdf4" stroke-width="4"/>
+</g></svg>
+</section>
+<section id="weekends" class="season"><div class="wrap"><div class="row"><div><div class="tiny">01 / FIRST SEASON</div><h2>四个周末，拍四集</h2></div><p>每次只改一个玩法，先玩一局，再决定要不要拍。</p></div>
+<div class="weeks">
+<article class="week"><div class="row"><b>WEEK 01</b>
+<svg viewBox="0 0 90 80" aria-hidden="true"><g stroke="#fdf8ed" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" fill="none"><g transform="rotate(12 50 40)"><path d="M30 58 36 12q14-3 28 0l7 46Z" fill="#fff6e2"/><path d="M28 57h45v7H28z" fill="#ff562c"/><path stroke="#172521" d="M43 29v4m11-4v4m-14 7q5 4 9 0 4 4 10 0"/><path d="M37 19h25" stroke="#172521"/></g><path d="m9 42 9-6 9 7-1 12-12 2-8-8Z" fill="#85d8b9"/><path d="m18 15 4 9m-14 0 8 6m57-2 9-7"/></g></svg></div>
+<h3>纸杯爸爸守擂</h3><p>兄弟俩轮流弹四颗纸球。镜头对准红线，最后一发慢放，看看谁赢。</p></article>
+<article class="week"><div class="row"><b>WEEK 02</b>
+<svg viewBox="0 0 90 80" aria-hidden="true"><g stroke="#fff8e9" stroke-width="3" stroke-linejoin="round"><rect x="15" y="15" width="37" height="51" rx="5" fill="#ff562c" transform="rotate(-17 33 40)"/><rect x="36" y="11" width="37" height="54" rx="5" fill="#ffd358" transform="rotate(13 53 38)"/><path d="m63 19-22 20 11 2-5 15 21-20-11-2Z" fill="#172521" stroke="none"/></g></svg></div>
+<h3>给爸爸加个盾</h3><p>抽一张手绘道具卡。纸盾挡一次，或多弹一发？让观众选下局的规则。</p></article>
+<article class="week"><div class="row"><b>WEEK 03</b>
+<svg viewBox="0 0 90 80" aria-hidden="true"><g stroke="#fff8e9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path fill="#85d8b9" d="M16 30Q17 20 30 20H55Q69 21 69 33V53Q69 61 59 61H24Q13 61 13 51Z"/><path d="m41 20 3-8m-18 50-2 6m28-6 2 6"/><circle cx="44" cy="9" r="4" fill="#ffd358"/><path stroke="#172521" d="M30 34v6m20-6v6m-15 8q5 5 10 0"/><path fill="#ff562c" d="m56 48 18-30 8 5-17 30-12 8Z"/></g></svg></div>
+<h3>纸杯变成了谁？</h3><p>孩子画出新角色，AI 帮忙试配色。用小提琴和钢琴录两小节出场曲。</p></article>
+<article class="week"><div class="row"><b>WEEK 04</b>
+<svg viewBox="0 0 90 80" aria-hidden="true"><g stroke="#fff8e9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="9" y="13" width="71" height="48" rx="5"/><path d="M10 25h69M45 62v7m-15 0h30M16 19h1m6 0h1m6 0h1"/><path d="M54 36v33l8-8 7 11 7-5-8-11 11-3Z" fill="#ff562c"/><path d="m33 30 4 8 9 2-7 6 1 8-8-4-8 4 2-9-7-6 10-1Z" stroke="none" fill="#ffd358"/></g></svg></div>
+<h3>把这一局写成游戏</h3><p>爸爸做一个能拖动、松手、击飞的网页原型。孩子先试玩，挑出最想改的一处。</p></article>
+</div></div></section>
+<section class="wrap paths" id="path">
+<div class="row"><div><div class="tiny">02 / ROADMAP</div><h2>从一只纸杯到八个关卡</h2></div><p>点开看下一步。想继续玩，再往前走。</p></div>
+<div class="routegrid">
+<div>
+<details><summary data-num="01">把餐桌变成擂台</summary><p>纸杯套两层，会不会更难打动？先试单杯，再让孩子挑一种材料做底座。拍下同样一发纸球让两个杯子滑了多远。</p></details>
+<details><summary data-num="02">加道具，换地图</summary><p>把积木搭成能被撞开的城墙。玩三局，只改一条让人觉得不公平的规则，再和旧版比一次。</p></details>
+<details><summary data-num="03">给角色写一首歌</summary><p>每个孩子画一个角色，给它一种能力和一段出场旋律。不看画面，家人能猜出谁要上场吗？</p></details>
+<details><summary data-num="04">让 AI 试做角色模型</summary><p>从一张原创草图出发，试两版配色和立体造型。让小作者挑出 AI 理解错的细节，保留最像自己想法的一版。</p></details>
+</div><div>
+<details><summary data-num="05">做一盒能送人的桌游</summary><p>先做一页纸的角色套、道具卡和规则。另一家人能独立玩完、还想换关，再考虑做扩展包或小批量打印。</p></details>
+<details><summary data-num="06">开放网页版试玩</summary><p>从四周试验的小原型里选一个有趣的玩法，加入双人轮流和自制地图。让观众在手机上试玩，看看他们在哪里停下来。</p></details>
+<details><summary data-num="07">教 AI 组队打联赛</summary><p>一队写“先抢道具”，一队写“守住中间”。让 AI 选策略，游戏程序按相同规则执行。赛后换一条指令，看看结果怎么变。</p></details>
+<details><summary data-num="08">让虚拟角色回到餐桌</summary><p>先试着用手机识别纸杯是否出界。如果自动判分能让人更专心玩，再探索 AR 特效和混合现实（MR）里的立体关卡。</p></details>
+</div></div>
+<div class="closeout"><strong>什么情况下拍下一集？</strong>孩子主动说“再来一局”，家长也乐在其中，另一家人看完视频就知道怎么玩。第一季，我们先看这三件事。</div>
+</section>
+</main>
+<footer><div class="wrap"><span>三兄弟实验室 · Three Sons Lab</span><a href="#top">回到顶部 ↑</a></div></footer>
+<dialog id="rules" aria-labelledby="game">
+<div class="row"><span class="tiny">EP. 01 / 约 3 分钟</span><button type="button" id="close" aria-label="关闭玩法">×</button></div>
+<h2 id="game">四发纸球，爸爸守得住吗？</h2>
+<svg class="setup" viewBox="0 0 425 130" role="img" aria-label="纸球起点离杯心约30厘米，杯心距红线约8厘米。每命中一次，发射点前进5厘米。">
+<rect width="425" height="130" rx="12" fill="#9ee1c3"/>
+<g stroke="#172521" stroke-width="2"><path d="M32 37v50m46-50v50m46-50v50m46-50v50"/><path d="M36 61h234" stroke-dasharray="4 5"/><circle cx="32" cy="61" r="9" fill="#fff"/><circle cx="300" cy="61" r="32" fill="#fff8ec"/><path d="M292 52v6m16-6v6m-20 10q6 4 12-1 6 5 12 1" fill="none" stroke-width="4" stroke-linecap="round"/><path d="M372 15v78" stroke="#e93818" stroke-width="5"/></g>
+<g text-anchor="middle" font-size="13" fill="#172521" font-weight="bold"><text x="32" y="111">起点</text><text x="147" y="111">命中前进一格</text><text x="300" y="111">爸爸杯</text><text x="372" y="111">出界线</text></g></svg>
+<ol><li>把画了爸爸的纸杯倒扣在桌上，杯心离红线约 8 厘米。线后留出空间。第一发离杯心约 30 厘米。</li><li>两人轮流各弹两颗纸球，沿桌面朝杯子弹。碰到杯子，下一发起点前移约 5 厘米。打空就原地再试。杯子倒了，在落点扶正。</li><li>杯口只要有一部分越过红线，兄弟队就赢。四发用完没出界，爸爸守擂成功。</li></ol>
+<aside><b>30 秒试拍</b><br>开头给爸爸杯配音：“你们只有四发！”接着拍整局，最后一发慢放。只拍手和桌面，发布前先让孩子一起看、一起决定。</aside>
+</dialog>
+<script>
+const rules=document.querySelector('#rules');
+document.querySelector('#play').onclick=()=>rules.showModal();
+document.querySelector('#close').onclick=()=>rules.close();
+rules.addEventListener('click',e=>{
+ if(e.target!==rules)return;
+ const r=rules.getBoundingClientRect();
+ if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)rules.close();
+});
+</script>
+</body></html>
